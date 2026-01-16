@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>URl SHortener</h1>
+    <% if(locals.id) { %>
+        <p>Short URL: http://localhost:8000/<%= id %></p>
+    <% } %>
+    <div>
+        <form method="POST" action="/url">
+            <label>Enter your orginal url</label>
+            <input type="text" name="url">
+            <button type="submit">Shorten</button>
+        </form>
+    </div>
+    
+</body>
+</html>
